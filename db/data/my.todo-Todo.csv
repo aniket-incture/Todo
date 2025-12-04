@@ -1,0 +1,21 @@
+ID;title;isDone;owner_ID
+f6d2c7e2-bf33-4c0c-b414-8b8d0eef5fa7;Buy groceries;false;7c8b5d2f-17af-4f0b-8c52-09fc3437d941
+3e9ed62b-8cd4-4f3e-8eac-9c3b44f98fb0;Finish CAP project;false;7c8b5d2f-17af-4f0b-8c52-09fc3437d941
+0ee2a53c-e2f9-4b36-9c89-9553a31f60bf;Walk the dog;true;3e236c53-4e0f-4cc0-8c98-f7dea07d3bde
+b7ac318f-8d31-4a35-a2a2-e3fc94f4fc8f;Clean the house;false;3e236c53-4e0f-4cc0-8c98-f7dea07d3bde
+8fd63db6-6260-4310-b284-e4ba21ff9d37;Pay electricity bill;true;d2a8be0e-87c8-43ca-8c51-b7e0a1e5eae3
+dcb19f7c-f749-4dd9-96fa-86a3ef976b91;Prepare presentation;false;d2a8be0e-87c8-43ca-8c51-b7e0a1e5eae3
+6b16f8d4-f3e1-41ea-adc4-68bbbf75f4c7;Write unit tests;false;80e5eb6e-bd78-4c88-b78b-34a7f2f92da3
+2c0a1cff-9ea5-4d17-bc67-8b687ad44b0c;Schedule meeting;false;80e5eb6e-bd78-4c88-b78b-34a7f2f92da3
+ef059b59-ccbf-4a11-ad16-8c196f919646;Respond to emails;true;bd4af0b3-f2b6-4b76-8b4a-4bb8dc235145
+2026e22f-d8c2-4ef4-9bc5-8f43648ea847;Backup database;false;bd4af0b3-f2b6-4b76-8b4a-4bb8dc235145
+c8b87396-61b5-4bfd-b34b-f49a220248e4;Refactor service;false;31d8eac5-e3ad-4cc9-acf2-b573a9eaddf8
+a40d1b1c-111d-4db0-9234-dc06fb84f9ec;Check security logs;false;31d8eac5-e3ad-4cc9-acf2-b573a9eaddf8
+d4820af4-2916-45b3-8c54-6a8902a50901;Plan sprint tasks;true;c59dcb7c-83d0-4ec1-b2a3-a1e2c56bc8dd
+0c76eeea-600c-49d3-af29-809cf38663fb;Clean inbox;false;c59dcb7c-83d0-4ec1-b2a3-a1e2c56bc8dd
+2a4fb2d2-e4d6-4886-b12e-4e29461a6869;Fix bug #342;false;f4a6b213-4ac8-4040-b68a-f6ff76cc9bf0
+ba9fc772-f611-4f87-ac1e-737f32cd83e7;Review pull requests;false;f4a6b213-4ac8-4040-b68a-f6ff76cc9bf0
+a054dcac-a476-4ae2-95b0-843f3273ff97;Optimize queries;true;224fe612-d01e-4f00-8721-859a2c1b29af
+d0a11d6d-1a04-49fd-b650-afbb658d6ca5;Write documentation;false;224fe612-d01e-4f00-8721-859a2c1b29af
+4f97f443-a57f-4fb1-ad53-d39df159c7a4;Prepare demo;false;cc17993e-b80d-4ad0-8b99-88ac0b0dd7f8
+55d9e187-b341-4ebe-ab8c-d9d05dd43ca3;Organize files;true;5c3c43cb-7ed2-4fb7-8acc-71913576398b
