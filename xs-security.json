@@ -1,0 +1,30 @@
+{
+  "xsappname": "todo-app",
+  "tenant-mode": "dedicated",
+  "scopes": [
+    { "name": "$XSAPPNAME.User", "description": "Basic Todo user" },
+    { "name": "$XSAPPNAME.Admin", "description": "Admin access" }
+  ],
+  "role-templates": [
+    {
+      "name": "TodoUser",
+      "description": "Standard user",
+      "scope-references": [ "$XSAPPNAME.User" ]
+    },
+    {
+      "name": "TodoAdmin",
+      "description": "Full access",
+      "scope-references": [ "$XSAPPNAME.User", "$XSAPPNAME.Admin" ]
+    }
+  ],
+  "oauth2-configuration": {
+    "token-validity": 900,
+    "refresh-token-validity": 86400,
+    "redirect-uris": [
+      "https://<your-app-host>/callback",
+      "http://localhost:3000/callback"
+    ],
+    "autoapprove": "false",
+    "system-attributes": ["groups", "rolecollections"]
+  }
+}
